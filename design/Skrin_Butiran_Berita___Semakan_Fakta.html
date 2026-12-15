@@ -1,0 +1,416 @@
+<!DOCTYPE html><html lang="ms"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>GlobalDesk — Butiran Berita &amp; Semakan Fakta</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#ffdbcf",
+            "on-tertiary-fixed-variant": "#832700",
+            "on-surface-variant": "#434655",
+            "on-surface": "#131b2e",
+            "secondary-container": "#e02928",
+            "surface": "#faf8ff",
+            "on-background": "#131b2e",
+            "on-secondary": "#ffffff",
+            "on-secondary-container": "#fffbff",
+            "on-tertiary-fixed": "#390c00",
+            "on-tertiary": "#ffffff",
+            "tertiary-fixed-dim": "#ffb59c",
+            "on-error-container": "#93000a",
+            "inverse-primary": "#b7c4ff",
+            "secondary-fixed-dim": "#ffb4ab",
+            "primary": "#0037b0",
+            "tertiary-container": "#a73400",
+            "inverse-surface": "#283044",
+            "surface-dim": "#d2d9f4",
+            "on-primary-fixed-variant": "#0039b5",
+            "background": "#faf8ff",
+            "on-secondary-fixed-variant": "#93000b",
+            "secondary": "#bb0112",
+            "surface-variant": "#dae2fd",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#ffc9b7",
+            "surface-container-highest": "#dae2fd",
+            "outline": "#747686",
+            "inverse-on-surface": "#eef0ff",
+            "surface-container-high": "#e2e7ff",
+            "tertiary": "#7f2500",
+            "outline-variant": "#c4c5d7",
+            "on-primary-fixed": "#001551",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#ffdad6",
+            "surface-container": "#eaedff",
+            "primary-fixed-dim": "#b7c4ff",
+            "surface-container-lowest": "#ffffff",
+            "on-secondary-fixed": "#410002",
+            "on-error": "#ffffff",
+            "surface-tint": "#2151da",
+            "primary-fixed": "#dce1ff",
+            "surface-container-low": "#f2f3ff",
+            "error-container": "#ffdad6",
+            "surface-bright": "#faf8ff",
+            "primary-container": "#1d4ed8",
+            "on-primary-container": "#cad3ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2rem",
+            "gutter": "1rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "title-lg": [
+              "Inter"
+            ],
+            "display-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "label-md": [
+              "Inter"
+            ],
+            "body-md": [
+              "Inter"
+            ],
+            "headline-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm": [
+              "Inter"
+            ],
+            "headline-lg-mobile": [
+              "Plus Jakarta Sans"
+            ],
+            "label-sm": [
+              "Inter"
+            ],
+            "body-lg": [
+              "Inter"
+            ],
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "label-lg": [
+              "Inter"
+            ],
+            "title-md": [
+              "Inter"
+            ]
+          },
+          "fontSize": {
+            "title-lg": [
+              "18px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "600"
+              }
+            ],
+            "display-lg-mobile": [
+              "28px",
+              {
+                "lineHeight": "34px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "display-lg": [
+              "40px",
+              {
+                "lineHeight": "48px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-md": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "letterSpacing": "0.02em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-md": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm": [
+              "12px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-lg-mobile": [
+              "24px",
+              {
+                "lineHeight": "30px",
+                "letterSpacing": "-0.015em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-sm": [
+              "11px",
+              {
+                "lineHeight": "14px",
+                "letterSpacing": "0.04em",
+                "fontWeight": "600"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "letterSpacing": "-0.01em",
+                "fontWeight": "600"
+              }
+            ],
+            "label-lg": [
+              "14px",
+              {
+                "lineHeight": "20px",
+                "fontWeight": "500"
+              }
+            ],
+            "title-md": [
+              "16px",
+              {
+                "lineHeight": "22px",
+                "fontWeight": "600"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background dark:bg-inverse-surface dark:text-inverse-on-surface font-body-md text-body-md antialiased min-h-screen" data-new-gr-c-s-check-loaded="14.1174.0" data-gr-ext-installed="">
+<header class="sticky top-0 z-50 w-full bg-surface-container-lowest dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full px-6 py-3 max-w-7xl mx-auto">
+<div class="flex items-center gap-6">
+<a class="text-title-lg font-title-lg font-bold text-primary dark:text-inverse-primary tracking-tight" href="#">GlobalDesk</a>
+<div class="relative w-72 md:w-80">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant dark:text-surface-variant text-body-lg">search</span>
+<input class="w-full pl-10 pr-4 py-1.5 bg-surface-container-low dark:bg-surface-container-high border border-outline-variant dark:border-outline rounded-lg font-body-md text-body-md text-on-surface dark:text-inverse-on-surface placeholder:text-on-surface-variant focus:outline-none focus:ring-2 focus:ring-primary-container" placeholder="Cari berita, topik, atau agensi..." type="text">
+</div>
+</div>
+<nav class="flex items-center gap-6">
+<a class="font-label-lg text-label-lg text-on-surface-variant dark:text-surface-variant hover:text-on-surface dark:hover:text-inverse-on-surface transition-all duration-150" href="#" id="nav-bulletin">Pilihan Buletin (2)</a>
+<button aria-label="Tukar Mod Gelap" class="p-2 rounded-lg text-on-surface-variant dark:text-surface-variant hover:bg-surface-container-low dark:hover:bg-surface-container-high hover:text-on-surface dark:hover:text-inverse-on-surface active:scale-95 transition-all duration-150 flex items-center justify-center" id="dark-mode-toggle" type="button">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</nav>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-6 space-y-6">
+<div>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span>← Kembali</span>
+</a>
+</div>
+<section class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 space-y-6">
+<div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-6">
+<div class="space-y-3 max-w-4xl">
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center px-2.5 py-1 rounded bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-wider">Perang Gaza</span>
+<span class="inline-flex items-center gap-1 font-label-md text-label-md text-on-surface-variant dark:text-surface-variant"><span class="material-symbols-outlined text-body-md">schedule</span> 15 minit lalu</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-body-sm">verified</span>
+              Disahkan 4 Sumber
+            </span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface dark:text-inverse-on-surface">Majlis Keselamatan PBB Lulus Resolusi Gencatan Senjata Segera &amp; Akses Kemanusiaan ke Gaza</h1>
+</div>
+<div class="flex flex-wrap items-center gap-3 shrink-0">
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline text-on-surface dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-surface-container-high font-label-lg text-label-lg active:scale-95 transition-all duration-150" id="btn-bernama-style" type="button"><span class="material-symbols-outlined text-body-lg">edit_document</span><span>Tukar ke Gaya BERNAMA</span></button><button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg active:scale-95 transition-all duration-150" id="btn-copy-summary" type="button">
+<span class="material-symbols-outlined text-body-lg">content_copy</span>
+<span>Salin Ringkasan</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg active:scale-95 transition-all duration-150" id="btn-save-bulletin" type="button">
+<span class="material-symbols-outlined text-body-lg">bookmark_add</span>
+<span>Simpan untuk Buletin</span>
+</button>
+</div>
+</div>
+<div class="bg-surface-container-low dark:bg-surface-container-high border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary">summarize</span>
+<h2 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">Ringkasan Poin Penting</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">FORMAT SKRIP SIARAN TV</span>
+</div>
+<ul class="space-y-3 font-body-lg text-body-lg text-on-surface dark:text-inverse-on-surface" id="summary-points"><li class="flex items-start gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-primary shrink-0"></span><span>Majlis Keselamatan PBB meluluskan resolusi mendesak gencatan senjata segera serta pembukaan semua laluan masuk bantuan kemanusiaan ke Semenanjung Gaza.</span></li><li class="flex items-start gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-primary shrink-0"></span><span>Setiausaha Agung PBB memberi amaran bahawa konvoi perubatan dan bekalan makanan perlu digerakkan dalam tempoh 24 jam bagi mengelakkan krisis kebuluran lebih buruk.</span></li><li class="flex items-start gap-3"><span class="mt-2 w-2 h-2 rounded-full bg-primary shrink-0"></span><span>Malaysia menyokong penuh ketetapan tersebut dan menggesa kuasa besar dunia memastikan pelaksanaan gencatan senjata dipatuhi tanpa syarat.</span></li></ul>
+</div>
+</section><section class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 space-y-4"><div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"><div class="flex flex-wrap items-center gap-3"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary dark:text-inverse-primary">article</span><h2 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">Draf Berita Gaya BERNAMA</h2></div><span class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant px-2.5 py-0.5 rounded bg-surface-container-low dark:bg-surface-container-high border border-outline-variant dark:border-outline">FORMAT GAYA BERNAMA</span></div><button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-surface-container-low dark:bg-surface-container-high hover:bg-surface-container text-on-surface dark:text-inverse-on-surface border border-outline-variant dark:border-outline font-label-md text-label-md active:scale-95 transition-all duration-150 self-start sm:self-auto" id="btn-copy-bernama" type="button"><span class="material-symbols-outlined text-body-md">content_copy</span><span>Salin Teks BERNAMA</span></button></div><div class="space-y-4 font-body-lg text-body-lg text-on-surface dark:text-inverse-on-surface"><p><strong>NEW YORK, 25 Mac (Bernama) --</strong> Majlis Keselamatan Pertubuhan Bangsa-Bangsa Bersatu (PBB) hari ini meluluskan resolusi yang mendesak gencatan senjata segera serta pembukaan semua laluan masuk bantuan kemanusiaan ke Semenanjung Gaza.</p><p>Setiausaha Agung PBB dalam kenyataan susulan memberi amaran bahawa konvoi perubatan dan bekalan makanan perlu digerakkan dalam tempoh 24 jam bagi mengelakkan krisis kebuluran yang lebih buruk di wilayah berkenaan.</p><p>Sementara itu, Malaysia menyatakan sokongan penuh terhadap ketetapan tersebut dan menggesa kuasa besar dunia memastikan pelaksanaan gencatan senjata dipatuhi tanpa syarat demi keselamatan penduduk awam.</p></div></section>
+<section class="space-y-4">
+<div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+<div class="space-y-1">
+<h2 class="font-headline-sm text-headline-sm text-on-surface dark:text-inverse-on-surface">Perbandingan Sumber</h2>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Semakan silang liputan terkini daripada 4 agensi berita utama.</p>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline text-on-surface dark:text-inverse-on-surface hover:bg-surface-container-low dark:hover:bg-surface-container-high font-label-lg text-label-lg active:scale-95 transition-all duration-150 self-start sm:self-auto" id="btn-open-all" type="button">
+<span>Buka Semua Sumber</span>
+<span class="material-symbols-outlined text-body-lg">open_in_new</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<article class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 flex flex-col justify-between gap-4 hover:border-outline transition-colors">
+<div class="space-y-3">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Al Jazeera</span>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary hover:underline" href="https://aljazeera.com" rel="noopener noreferrer" target="_blank">aljazeera.com</a>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">UN Security Council passes resolution demanding immediate Gaza ceasefire</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Laporan dari New York memetik diplomat PBB bahawa resolusi terbaharu itu mewajibkan laluan selamat untuk bantuan kemanusiaan ke utara Gaza.</p>
+</div>
+<div class="pt-2 border-t border-outline-variant dark:border-outline flex justify-end">
+<a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-low dark:bg-surface-container-high hover:bg-surface-container text-on-surface dark:text-inverse-on-surface font-label-md text-label-md transition-colors" href="https://aljazeera.com" rel="noopener noreferrer" target="_blank">
+<span>Buka Pautan Asal</span>
+<span class="material-symbols-outlined text-body-md">open_in_new</span>
+</a>
+</div>
+</article>
+<article class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 flex flex-col justify-between gap-4 hover:border-outline transition-colors">
+<div class="space-y-3">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">BBC</span>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary hover:underline" href="https://bbc.com" rel="noopener noreferrer" target="_blank">bbc.com</a>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">UNSC backs immediate truce and unrestricted aid access in Gaza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Wartawan PBB BBC melaporkan undian majoriti dicapai selepas rundingan intensif berhubung mekanisme pemantauan gencatan senjata.</p>
+</div>
+<div class="pt-2 border-t border-outline-variant dark:border-outline flex justify-end">
+<a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-low dark:bg-surface-container-high hover:bg-surface-container text-on-surface dark:text-inverse-on-surface font-label-md text-label-md transition-colors" href="https://bbc.com" rel="noopener noreferrer" target="_blank">
+<span>Buka Pautan Asal</span>
+<span class="material-symbols-outlined text-body-md">open_in_new</span>
+</a>
+</div>
+</article>
+<article class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 flex flex-col justify-between gap-4 hover:border-outline transition-colors">
+<div class="space-y-3">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Astro Awani</span>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary hover:underline" href="https://astroawani.com" rel="noopener noreferrer" target="_blank">astroawani.com</a>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">Resolusi PBB: Malaysia gesa pematuhan segera gencatan senjata Gaza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Wisma Putra menegaskan komuniti antarabangsa mesti bertindak tegas memastikan bantuan perubatan sampai kepada penduduk awam.</p>
+</div>
+<div class="pt-2 border-t border-outline-variant dark:border-outline flex justify-end">
+<a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-low dark:bg-surface-container-high hover:bg-surface-container text-on-surface dark:text-inverse-on-surface font-label-md text-label-md transition-colors" href="https://astroawani.com" rel="noopener noreferrer" target="_blank">
+<span>Buka Pautan Asal</span>
+<span class="material-symbols-outlined text-body-md">open_in_new</span>
+</a>
+</div>
+</article>
+<article class="bg-surface-container-lowest dark:bg-inverse-surface border border-outline-variant dark:border-outline rounded-xl p-6 flex flex-col justify-between gap-4 hover:border-outline transition-colors">
+<div class="space-y-3">
+<div class="flex items-center justify-between gap-2">
+<span class="font-title-md text-title-md text-on-surface dark:text-inverse-on-surface">Berita RTM</span>
+<a class="font-label-md text-label-md text-primary dark:text-inverse-primary hover:underline" href="https://berita.rtm.gov.my" rel="noopener noreferrer" target="_blank">berita.rtm.gov.my</a>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-surface dark:text-inverse-on-surface">PBB lulus resolusi gencatan senjata Gaza, konvoi bantuan bersiap sedia</h3>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">Agensi bantuan kemanusiaan PBB memaklumkan ratusan lori membawa bekalan makanan dan ubat-ubatan kini menunggu di sempadan Rafah.</p>
+</div>
+<div class="pt-2 border-t border-outline-variant dark:border-outline flex justify-end">
+<a class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-surface-container-low dark:bg-surface-container-high hover:bg-surface-container text-on-surface dark:text-inverse-on-surface font-label-md text-label-md transition-colors" href="https://berita.rtm.gov.my" rel="noopener noreferrer" target="_blank">
+<span>Buka Pautan Asal</span>
+<span class="material-symbols-outlined text-body-md">open_in_new</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+</main>
+<script>
+    const darkModeToggle = document.getElementById('dark-mode-toggle');
+    darkModeToggle.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+
+    const copyBtn = document.getElementById('btn-copy-summary');
+    copyBtn.addEventListener('click', () => {
+      const points = Array.from(document.querySelectorAll('#summary-points li span:last-child'))
+        .map((el, idx) => `${idx + 1}. ${el.textContent.trim()}`)
+        .join('\n');
+      navigator.clipboard?.writeText(points);
+      const label = copyBtn.querySelector('span:last-child');
+      const original = label.textContent;
+      label.textContent = 'Ringkasan Disalin';
+      setTimeout(() => {
+        label.textContent = original;
+      }, 1800);
+    });
+
+    const saveBtn = document.getElementById('btn-save-bulletin');
+    const navBulletin = document.getElementById('nav-bulletin');
+    let saved = false;
+    saveBtn.addEventListener('click', () => {
+      saved = !saved;
+      const label = saveBtn.querySelector('span:last-child');
+      if (saved) {
+        label.textContent = 'Disimpan dalam Buletin';
+        navBulletin.textContent = 'Pilihan Buletin (3)';
+      } else {
+        label.textContent = 'Simpan untuk Buletin';
+        navBulletin.textContent = 'Pilihan Buletin (2)';
+      }
+    });
+  </script>
+
+
+
+
+
+
+<grammarly-desktop-integration data-grammarly-shadow-root="true" style="visibility: visible !important;"></grammarly-desktop-integration></body></html>

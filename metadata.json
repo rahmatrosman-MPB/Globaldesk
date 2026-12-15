@@ -1,0 +1,6 @@
+{
+  "name": "GlobalDesk",
+  "description": "Portal semakan fakta berita global, perbandingan sumber agensi utama, dan penyediaan skrip siaran gaya BERNAMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
